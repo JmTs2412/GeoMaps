@@ -36,7 +36,7 @@ fun HomeScreen(navController: NavController) {
                     .fillMaxWidth(0.6f)
                     .height(50.dp)
             ) {
-                Text("Ver Mapa")
+                Text("Ir a Map")
             }
 
             Spacer(modifier = Modifier.height(16.dp))
